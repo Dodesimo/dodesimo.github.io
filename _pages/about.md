@@ -13,7 +13,7 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 ---
 
-Hi! My name is Devam, and I'm a student studying computer science at Georgia Tech, concentrating in **Intelligence** and **Modeling & Simulation.**
+Hi! My name is Devam, and I'm a student studying computer science at Georgia Tech, concentrating in **Intelligence** and **Modeling & Simulation.** After I finish my BS in May 2027, I'm staying on for an **MS in Computer Science** concentrating in **Computing Systems**.
 
 Most of my coursework has leaned toward **machine learning theory and computer vision**, and I'm hoping to take natural language processing next. On the simulation side, I'm curious about the hardware that makes simulation efficient, like memory sharing and parallelization.
 
@@ -21,13 +21,13 @@ I'm experienced in **backend and full-stack development, as well as AI engineeri
 
 I'm also curious and interested in **low-latency development and AI infrastructure**
 
-Right now, I'm interning at [**Amazon Web Services (AWS)**](https://www.aws.amazon.com) on a **networking infrastructure** team, prototyping an MCP server that lets on-call engineers ask questions of millions of DNS and DHCP resolution logs in plain English.
+Right now, I'm interning at [**Amazon Web Services (AWS)**](https://www.aws.amazon.com) on a **networking infrastructure** team, prototyping an MCP server that lets on-call engineers ask questions of millions of DNS and DHCP resolution logs in plain English. So far I've built four MCP tools with SQL guardrails for log analysis and DHCP DORA correlation, and shipped S3-triggered Lambdas that convert JSON logs to Parquet, making Athena queries **10x** faster.
 
 Before that, I interned at:
 
-- [**Millennium**](https://www.mlp.com/) on the **latency-critical trading** team, building a C++ service that streams Level 1 order book snapshots downstream so portfolio managers can backtest macro strategies they previously couldn't.
-- [**Cisco**](https://www.cisco.com/site/us/en/products/security/secure-email/index.html), working on the **Email Threat Defense Team** to prototype Gmail message remediation and productionize bulk Outlook message remediation and reclassification.
-- [**InPharmD**](https://inpharmd.com/our_story) (**Y Combinator W21**), developing a deep-research literature review algorithm for drug diagnosis now used by **300 hospitals** nationwide.
+- [**Millennium**](https://www.mlp.com/) on the **latency-critical trading** team, building a C++ service that streams Level 1 order book snapshots downstream so portfolio managers can backtest macro strategies they previously couldn't. I multithreaded its Arrow table processing for a **5x** throughput gain and cut lookup latency by **20%** by swapping hash maps for thread-local vectors.
+- [**Cisco**](https://www.cisco.com/site/us/en/products/security/secure-email/index.html), working on the **Email Threat Defense Team** to prototype Gmail message remediation and productionize bulk Outlook message remediation and reclassification. That included an SQS/Lambda pipeline that remediates **5,000+** emails concurrently.
+- [**InPharmD**](https://inpharmd.com/our_story) (**Y Combinator W21**), developing a deep-research literature review algorithm for drug diagnosis now used by **300 hospitals** nationwide, cutting diagnosis time by **80%**.
 - [**whiz.ai**](https://www.iqvia.com/locations/united-states/solutions/life-sciences/information-solutions/business-intelligence-and-analytics/) (acquired by **IQVIA**), building a system that selects optimal exploratory data analysis algorithms from natural-language queries.
 
 In terms of academia, I have worked with:
@@ -96,5 +96,18 @@ As you can see, **I enjoy wearing a bunch of hats.**
 ![Distributed Systems](https://img.shields.io/badge/Distributed%20Systems-6A1B9A?style=flat)
 ![Information Retrieval](https://img.shields.io/badge/Information%20Retrieval-2E7D32?style=flat)
 ![Concurrency](https://img.shields.io/badge/Concurrency-C62828?style=flat)
+
+---
+
+### 🤖 AI Tools & Agentic Systems
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-412991?style=flat&logo=openai&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
+![Amazon Kiro](https://img.shields.io/badge/Amazon%20Kiro-7B42F6?style=flat)
+![GrokBot](https://img.shields.io/badge/GrokBot-000000?style=flat)
+![Lovable](https://img.shields.io/badge/Lovable-FF4F7B?style=flat)
+![Replit](https://img.shields.io/badge/Replit-F26207?style=flat&logo=replit&logoColor=white)
+![Meta Muse](https://img.shields.io/badge/Meta%20Muse-0866FF?style=flat&logo=meta&logoColor=white)
 
 ---

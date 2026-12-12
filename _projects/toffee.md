@@ -21,7 +21,9 @@ Toffee has AI at its core. You upload a document, a YouTube video, or even an An
 In this project, I:
 
 - Developed a full-stack AI study tool with **React** and **FastAPI** that converts documents into quizzes and flashcards
-- Designed five API endpoints to convert PDFs, plaintext, and YouTube transcripts into JSON-formatted quiz questions using **Google Gemini Flash** and **regex**, deployed on **Vercel**
+- Built five API endpoints that turn PDFs, plaintext, and YouTube transcripts into JSON quiz questions through LLMs, deployed on **Vercel**
+- Routed LLM calls through **OpenRouter** based on input complexity, standardizing outputs with **Pydantic**
+- Guarded against hallucinations with a second LLM that checks each question against its source line and discards anything ungrounded
 - Used **Firestore** to save user sessions and **100+** generated flashcards across MCQ, T/F, and FITB quiz formats
 
 ### How it works

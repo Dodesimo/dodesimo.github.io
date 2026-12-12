@@ -17,6 +17,7 @@ End to end, it takes raw Shakespeare sonnets, learns to predict the next token, 
 - Implemented a Transformer language model from scratch in **C++**, including single-head attention, cross-entropy loss, and layer normalization, using **Eigen** matrix operations
 - Built a custom word-level tokenizer that constructs vocabularies of **5,000+** tokens from **10,000** lines of raw text using `std::vector` and `std::unordered_map`
 - Designed a binary model serialization pipeline and engineered a REST inference endpoint with **Crow**, enabling real-time text generation from saved model weights
+- Implemented backpropagation and gradient descent by hand, training the model without any ML framework
 
 ### The model
 
