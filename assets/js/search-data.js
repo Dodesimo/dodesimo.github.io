@@ -23,13 +23,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-cv",
-          title: "cv",
-          description: "my resume in markdown form.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
         },{id: "projects-the-bioinformagician",
           title: 'The Bioinformagician',
           description: "Bioinformatics and RAG",
@@ -51,13 +44,6 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/toffee/";
             },},{
-        id: 'social-cv',
-        title: 'CV',
-        section: 'Socials',
-        handler: () => {
-          window.open("/assets/pdf/DevamMondalResume.pdf", "_blank");
-        },
-      },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
